@@ -1,7 +1,9 @@
-// 2
+// 3
 
-function greeting(user) {
-  return `Доброго дня, ${user.name} ${user.family}`;
+function OutObjects(obj) {
+  for (let key in obj) {
+    console.log(key, obj[key]);
+  }
 }
 
-console.log(greeting(User));
+OutObjects(User);
