@@ -1,26 +1,15 @@
-// 4
+// 5
 
-const car = {
-  color: "Gray",
-  model: "X",
-  brand: "Tesla",
-  engine_size: 670,
-  capacity: 5,
-  speed: 0,
-  maxSpeed: 250,
-  accelerate(value) {
-    this.speed = this.speed + value;
-    if (this.speed > this.maxSpeed) {
-      this.speed = this.maxSpeed;
-    }
-  },
-  deaccelerate(value) {
-    this.speed = this.speed - value;
-    if (this.speed < 0) {
-      this.speed = 0;
-    }
-  },
-  stop() {
-    this.speed = 0;
-  },
-};
+function Car(color, model, brand, engine_size, capacity, maxSpeed) {
+  this.color = color;
+  this.model = model;
+  this.brand = brand;
+  this.engine_size = engine_size;
+  this.capacity = capacity;
+  this.speed = 0;
+  this.maxSpeed = maxSpeed;
+}
+
+const copyCar = new Car("Black", "S", "Tesla", 1020, 4, 50, 322);
+
+const copyCarTwo = new Car("Red", "S", "Tesla", 1020, 3, 65, 300);
