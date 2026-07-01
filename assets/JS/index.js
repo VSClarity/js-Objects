@@ -1,15 +1,7 @@
-// 1
+// 2
 
-const User = {
-  name: "Aleksey",
-  family: "Chernov",
-  email: "aleksche@gmail.com",
-  password: "qwerty123",
-  numberPhone: "+380661121122",
-  address: {
-    city: "Kiyv",
-    street: "Pushkina",
-    house: 10,
-    apartment: "163",
-  },
-};
+function greeting(user) {
+  return `Доброго дня, ${user.name} ${user.family}`;
+}
+
+console.log(greeting(User));
