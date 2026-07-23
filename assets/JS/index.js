@@ -43,22 +43,34 @@ const car = {
   speed: 0,
   maxSpeed: 250,
   accelerate(value) {
-    this.speed += value;
-    if (this.speed > this.maxSpeed) {
-      this.speed = this.maxSpeed;
+    if (value > 0) {
+      this.speed += value;
+
+      if (this.speed > this.maxSpeed) {
+        this.speed = this.maxSpeed;
+      }
+    } else {
+      console.log("Неправильное значение");
     }
   },
+
   deaccelerate(value) {
-    this.speed = this.speed - value;
-    if (this.speed < 0) {
-      this.speed = 0;
+    if (value > 0) {
+      this.speed -= value;
+
+      if (this.speed < 0) {
+        this.speed = 0;
+      }
+    } else {
+      console.log("Неправильное значение");
     }
-  },
-  stop() {
-    this.speed = 0;
   },
 };
 
+car.accelerate(223);
+console.log(car.speed);
+car.deaccelerate(33);
+console.log(car.speed);
 // 5
 
 function Car(color, model, brand, engine_size, capacity, maxSpeed) {
