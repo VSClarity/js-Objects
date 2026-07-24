@@ -38,7 +38,7 @@ const car = {
   color: "Gray",
   model: "X",
   brand: "Tesla",
-  engine_size: 670,
+  engineSize: 670,
   capacity: 5,
   speed: 0,
   maxSpeed: 250,
@@ -71,13 +71,14 @@ car.accelerate(223);
 console.log(car.speed);
 car.deaccelerate(33);
 console.log(car.speed);
+
 // 5
 
-function Car(color, model, brand, engine_size, capacity, maxSpeed) {
+function Car(color, model, brand, engineSize, capacity, maxSpeed) {
   this.color = color;
   this.model = model;
   this.brand = brand;
-  this.engine_size = engine_size;
+  this.engineSize = engineSize;
   this.capacity = capacity;
   this.speed = 0;
   this.maxSpeed = maxSpeed;
